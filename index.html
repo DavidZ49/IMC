@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>IMC</h1>
+    </header>
+
+    <main>
+        <form id="formaIMC">
+            <label>
+                Peso (kg)
+                <input type="number" id="peso" min="20" max="300" required>
+            </label>
+
+            <label>
+                Altura (m)
+                <input type="number" id="altura" step="0.01" min="1" max="2.5" required>
+            </label>
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <section id="resultado"></section>
+    </main>
+
+    <footer>
+        <p>Autor: David Correa Tejera</p>
+    </footer>
+
+    <script src="Script/script.js"></script>
+</body>
+
+</html>
